@@ -266,9 +266,9 @@ flowchart TD
     H -->|"30–70% Medium"| J[Flag for step-up / stricter approval threshold]
     H -->|"> 70% High"| K[Force Manual Approval or Reject]
 
-    style I fill:#d4edda
-    style J fill:#fff3cd
-    style K fill:#f8d7da
+    style I fill:#333333,color:#ffffff,stroke:#666666
+    style J fill:#4f4f4f,color:#ffffff,stroke:#777777
+    style K fill:#222222,color:#ffffff,stroke:#555555
 ```
 
 ---
@@ -289,11 +289,11 @@ flowchart TD
     F -->|Suspicious| FLAG
     F -->|Clear| PASS[PASS: Proceed to Approval Engine]
 
-    style DENY1 fill:#f8d7da
-    style DENY2 fill:#f8d7da
-    style DENY3 fill:#f8d7da
-    style FLAG fill:#fff3cd
-    style PASS fill:#d4edda
+    style DENY1 fill:#222222,color:#ffffff,stroke:#555555
+    style DENY2 fill:#222222,color:#ffffff,stroke:#555555
+    style DENY3 fill:#222222,color:#ffffff,stroke:#555555
+    style FLAG fill:#4f4f4f,color:#ffffff,stroke:#777777
+    style PASS fill:#333333,color:#ffffff,stroke:#666666
 ```
 
 ---
@@ -319,10 +319,10 @@ flowchart TD
 
     AUTO --> CALL
 
-    style AUTO fill:#d4edda
-    style CALL fill:#d4edda
-    style REJ fill:#f8d7da
-    style MANUAL fill:#fff3cd
+    style AUTO fill:#333333,color:#ffffff,stroke:#666666
+style CALL fill:#333333,color:#ffffff,stroke:#666666
+style REJ fill:#222222,color:#ffffff,stroke:#555555
+style MANUAL fill:#4f4f4f,color:#ffffff,stroke:#777777
 ```
 
 ---
