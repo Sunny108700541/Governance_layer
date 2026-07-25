@@ -243,9 +243,9 @@ flowchart TD
     H -->|Yes| J[Consume token, decrement bucket]
     J --> K[ALLOW: Proceed to Time/Geo/Device Check]
 
-    style E fill:#f8d7da
-    style I fill:#f8d7da
-    style K fill:#d4edda
+    style DENY1 fill:#424242,color:#ffffff,stroke:#616161
+style DENY2 fill:#424242,color:#ffffff,stroke:#616161
+style ALLOW fill:#2e3b2b,color:#ffffff,stroke:#4caf50
 ```
 
 ---
