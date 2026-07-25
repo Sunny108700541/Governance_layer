@@ -183,9 +183,9 @@ flowchart TD
     CHK2 -->|No| DENY2[DENY: Out of Scope]
     CHK2 -->|Yes| ALLOW[ALLOW: Proceed to Spend Limit Check]
 
-    style DENY1 fill:#f8d7da
-    style DENY2 fill:#f8d7da
-    style ALLOW fill:#d4edda
+    style DENY1 fill:#e2e3e5
+    style DENY2 fill:#e2e3e5
+    style ALLOW fill:#e2e3e5
 ```
 
 ---
